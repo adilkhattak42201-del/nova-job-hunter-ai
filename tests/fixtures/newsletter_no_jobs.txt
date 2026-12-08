@@ -1,0 +1,11 @@
+Weekly Product Newsletter
+
+Hello there,
+
+Thanks for subscribing to our newsletter. This week we shipped a new
+dashboard, improved search and fixed a bunch of bugs.
+
+Read the full changelog on our blog.
+
+You are receiving this email because you signed up for our updates.
+Unsubscribe anytime.

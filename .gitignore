@@ -1,0 +1,57 @@
+# ==========================================================================
+# NOVA Job Hunter AI - keep secrets, personal data and runtime artifacts out
+# of version control. NEVER commit any of the files below.
+# ==========================================================================
+
+# --- OAuth / credentials / tokens -----------------------------------------
+credentials.json
+client_secret*.json
+token.json
+*.token
+.env
+.env.*
+!.env.example
+
+# --- Local configuration (may contain API keys / personal details) --------
+config/nova.ini
+
+# --- Personal data, databases and CVs -------------------------------------
+data/
+*.db
+*.sqlite
+*.sqlite3
+*.pdf
+*.doc
+*.docx
+
+# --- Logs -----------------------------------------------------------------
+logs/
+*.log
+
+# --- Python environments / caches ----------------------------------------
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.screenshots/
+
+# --- Temporary debug scripts ---------------------------------------------
+_dbg*.py
+
+# --- Raw working screenshots (curated copies live in docs/screenshots/) ---
+images/
+
+# --- Internal notes / progress log ---------------------------------------
+DEVELOPMENT_PROGRESS.md
+
+# --- IDE / OS -------------------------------------------------------------
+.idea/
+.vscode/
+Thumbs.db
+desktop.ini
+.DS_Store

@@ -1,0 +1,13 @@
+New jobs for your search
+
+Senior Python Developer
+TechCorp · Remote
+Full-time · $120,000 - $150,000 a year
+We are hiring a Senior Python Developer to build REST APIs with FastAPI, PostgreSQL and AWS. Docker experience preferred.
+Apply: https://www.indeed.com/viewjob?jk=abc123def456&from=serp
+
+Machine Learning Engineer
+AI Labs Inc · San Francisco, CA
+Contract · $90 - $120 an hour
+Build ML models with TensorFlow, PyTorch and Scikit-learn. Strong Python and SQL skills required.
+Apply: https://www.indeed.com/viewjob?jk=xyz789uvw012&from=serp

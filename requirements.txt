@@ -1,0 +1,36 @@
+# NOVA Job Hunter AI
+# Python 3.11
+
+# --- Gmail API (official, OAuth 2.0) ---
+google-api-python-client==2.149.0
+google-auth==2.36.0
+google-auth-oauthlib==1.2.1
+google-auth-httplib2==0.2.0
+
+# Google transport pinned so protobuf stays <6 (required by Streamlit).
+google-api-core==2.19.2
+googleapis-common-protos==1.63.2
+proto-plus==1.24.0
+protobuf==5.29.6
+
+# --- Database ---
+SQLAlchemy==2.0.36
+
+# --- Parsing ---
+beautifulsoup4==4.12.3
+feedparser==6.0.11
+
+# --- CV reading (Milestone 3) ---
+pypdf==5.1.0
+
+# --- Config ---
+python-dotenv==1.0.1
+
+# --- Dashboard (Milestone 2) ---
+streamlit==1.40.2
+pandas==2.2.3
+openpyxl==3.1.5
+
+# --- Testing ---
+pytest==8.3.4
+pytest-mock==3.14.0

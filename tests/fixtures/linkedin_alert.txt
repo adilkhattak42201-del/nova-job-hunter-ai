@@ -1,0 +1,15 @@
+Hi Adil,
+
+New jobs that match your search:
+
+Senior Python Developer
+TechCorp Solutions Pvt Ltd · Remote, India
+Full-time
+Build scalable backend services with Python, Django, PostgreSQL and AWS. Experience with Docker and CI/CD required.
+View job: https://www.linkedin.com/comm/jobs/view/3912345678/?trackingId=abc123&refId=xyz
+
+Data Engineer
+DataWorks Inc · Bangalore, Karnataka, India
+Full-time
+Design ETL pipelines using Spark, Airflow, Kafka and Snowflake. Strong SQL and Python required.
+View job: https://www.linkedin.com/comm/jobs/view/3912345679/?trackingId=def456
